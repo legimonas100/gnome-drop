@@ -1,0 +1,12 @@
+[Unit]
+Description=Gnome Drop file receiver
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/gnome-dropd
+Restart=on-failure
+RestartSec=2s
+
+[Install]
+WantedBy=default.target

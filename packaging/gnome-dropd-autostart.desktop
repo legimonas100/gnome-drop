@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Gnome Drop
+Comment=Start the Gnome Drop file receiver
+Exec=systemctl --user start gnome-dropd.service
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
